@@ -1,0 +1,69 @@
+body {
+  background-color: lightyellow;
+  font-family: comic sans ms;
+  padding: 20px;
+}
+
+h1 {
+  color: darkblue;
+}
+
+#icon {
+  font-size: 50px;
+  cursor: pointer;
+  width: 70px;
+  text-align: center;
+}
+
+#chargebox {
+  width: 60px;
+  height: 15px;
+  background-color: lightgray;
+  border: 2px solid black;
+}
+
+#chargefill {
+  width: 0%;
+  height: 100%;
+  background-color: orange;
+}
+
+#chargetext {
+  color: gray;
+  font-size: 12px;
+}
+
+#flightarea {
+  width: 500px;
+  height: 200px;
+  background-color: lightblue;
+  border: 3px solid blue;
+  position: relative;
+  padding: 10px;
+}
+
+#ball {
+  width: 20px;
+  height: 20px;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+  display: none;
+}
+
+#slider {
+  width: 100%;
+  height: 25px;
+  background-color: gray;
+  border: 2px solid black;
+}
+
+#sliderfill {
+  width: 0%;
+  height: 100%;
+  background-color: orange;
+}
+
+h2 {
+  color: darkblue;
+}
